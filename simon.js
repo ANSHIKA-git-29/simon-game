@@ -40,9 +40,6 @@ function levelup(){
    let randindex=Math.floor(Math.random()*4);//0-3
    let randcol=btncol[randindex];
    let randbutton=document.querySelector(`.${randcol}`);
-//    console.log(randindex);
-//    console.log(randcol);
-//    console.log(randbutton);
 
    gameSeq.push(randcol);
    console.log(gameSeq);
